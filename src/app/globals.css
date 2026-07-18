@@ -1,0 +1,303 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Light Theme */
+  --background: #f8f9fa;
+  --foreground: #1A1A1A;
+
+  --card: #FFFFFF;
+  --card-foreground: #1A1A1A;
+
+  /* Primary translates to the Dark Purple brand */
+  --primary: #381540;
+  --primary-light: #52245C;
+
+  /* Accent translates to the Orange brand */
+  --accent: #FF7E47;
+  --accent-light: #FF9D72;
+
+  --secondary: #EFCB68;
+
+  --muted: #f1f3f5;
+  --muted-foreground: #6b7280;
+
+  --border: #e5e7eb;
+  --ring: var(--primary);
+
+  --sidebar: #ffffff;
+  --sidebar-foreground: #4b5563;
+  --sidebar-active: var(--primary);
+}
+
+.dark {
+  /* Dark Theme with deep purple hues */
+  --background: #0f0a14;
+  --foreground: #f4effa;
+
+  --card: #160f1d;
+  --card-foreground: #e8e4e0;
+
+  --primary: #381540;
+  --primary-light: #52245C;
+
+  --accent: #FF7E47;
+  --accent-light: #FF9D72;
+
+  --secondary: #F7D976;
+
+  --muted: #241930;
+  --muted-foreground: #9b8fa0;
+
+  --border: #2c1e3a;
+  --ring: var(--primary);
+
+  --sidebar: #120c18;
+  --sidebar-foreground: #9b8fa0;
+  --sidebar-active: var(--primary);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background: var(--background);
+  color: var(--foreground);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--muted);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--muted-foreground);
+}
+
+/* Glass morphism utility */
+.glass {
+  background: color-mix(in srgb, var(--card) 85%, transparent);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid color-mix(in srgb, var(--border) 50%, transparent);
+}
+
+.glass-light {
+  background: color-mix(in srgb, var(--card) 60%, transparent);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid color-mix(in srgb, var(--border) 30%, transparent);
+}
+
+/* Gradient text — brand gradient */
+.gradient-text {
+  background: linear-gradient(135deg, var(--primary), var(--accent));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.gradient-text-alt {
+  background: linear-gradient(135deg, var(--primary-light), var(--accent-light));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Shimmer animation */
+@keyframes shimmer {
+  0% {
+    transform: translateX(-100%);
+  }
+
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+.shimmer {
+  position: relative;
+  overflow: hidden;
+}
+
+.shimmer::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(90deg, transparent, color-mix(in srgb, var(--primary) 4%, transparent), transparent);
+  animation: shimmer 2.5s infinite;
+}
+
+/* Pulse glow — brand orange */
+@keyframes pulse-glow {
+
+  0%,
+  100% {
+    box-shadow: 0 0 0 0 color-mix(in srgb, var(--primary) 40%, transparent);
+  }
+
+  50% {
+    box-shadow: 0 0 24px 6px color-mix(in srgb, var(--primary) 15%, transparent);
+  }
+}
+
+.pulse-glow {
+  animation: pulse-glow 2.5s ease-in-out infinite;
+}
+
+/* Purple pulse glow */
+@keyframes pulse-glow-purple {
+
+  0%,
+  100% {
+    box-shadow: 0 0 0 0 color-mix(in srgb, var(--accent) 40%, transparent);
+  }
+
+  50% {
+    box-shadow: 0 0 24px 6px color-mix(in srgb, var(--accent) 15%, transparent);
+  }
+}
+
+.pulse-glow-purple {
+  animation: pulse-glow-purple 3s ease-in-out infinite;
+}
+
+/* Fade in */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-in {
+  animation: fadeIn 0.35s ease-out forwards;
+}
+
+/* Slide up */
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.slide-up {
+  animation: slideUp 0.4s ease-out forwards;
+}
+
+/* Stat card hover effect */
+.stat-card {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.stat-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 30px color-mix(in srgb, var(--primary) 8%, transparent), 0 4px 12px color-mix(in srgb, var(--foreground) 5%, transparent);
+  border-color: color-mix(in srgb, var(--primary) 20%, transparent);
+}
+
+/* Table row hover */
+.table-row-hover {
+  transition: background-color 0.15s ease;
+}
+
+.table-row-hover:hover {
+  background-color: color-mix(in srgb, var(--primary) 3%, transparent);
+}
+
+/* Sidebar link */
+.sidebar-link {
+  transition: all 0.2s ease;
+}
+
+.sidebar-link:hover {
+  background-color: color-mix(in srgb, var(--primary) 6%, transparent);
+}
+
+.sidebar-link.active {
+  background-color: color-mix(in srgb, var(--primary) 10%, transparent);
+  color: var(--primary);
+  border-right: 2px solid var(--primary);
+}
+
+/* Brand button */
+.btn-brand {
+  background: linear-gradient(135deg, var(--primary), var(--primary-light));
+  color: white;
+  transition: all 0.25s ease;
+}
+
+.btn-brand:hover {
+  background: linear-gradient(135deg, var(--primary-light), var(--primary));
+  box-shadow: 0 4px 16px color-mix(in srgb, var(--primary) 25%, transparent);
+  transform: translateY(-1px);
+}
+
+/* Badge glow */
+.badge-glow {
+  box-shadow: 0 0 8px color-mix(in srgb, var(--primary) 20%, transparent);
+}
+
+/* Accent card */
+.accent-card {
+  background: linear-gradient(145deg, color-mix(in srgb, var(--accent) 15%, transparent), var(--card));
+  border: 1px solid color-mix(in srgb, var(--accent) 20%, transparent);
+}
+
+/* Page transition */
+@keyframes pageEnter {
+  from {
+    opacity: 0;
+    transform: translateY(12px) scale(0.995);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.page-enter {
+  animation: pageEnter 0.45s ease-out forwards;
+}
+
+/* Glow ring for focus */
+.focus-ring:focus-within {
+  border-color: color-mix(in srgb, var(--primary) 40%, transparent);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--primary) 10%, transparent);
+}

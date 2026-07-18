@@ -1,0 +1,104 @@
+
+> fundy-admin-dashboard@0.1.0 build
+> next build
+
+▲ Next.js 16.1.6 (Turbopack)
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 6.9s
+  Running TypeScript ...
+  Collecting page data using 7 workers ...
+  Generating static pages using 7 workers (0/48) ...
+The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+  Generating static pages using 7 workers (12/48) 
+  Generating static pages using 7 workers (24/48) 
+The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+  Generating static pages using 7 workers (36/48) 
+✓ Generating static pages using 7 workers (48/48) in 965.3ms
+  Finalizing page optimization ...
+
+Route (app)
+┌ ○ /
+├ ○ /_not-found
+├ ○ /accounts
+├ ○ /analytics
+├ ○ /api
+├ ○ /audit
+├ ○ /businesses
+├ ○ /cards
+├ ○ /chats
+├ ○ /community
+├ ○ /compliance
+├ ○ /config
+├ ○ /customers
+├ ○ /disputes
+├ ○ /feature-flags
+├ ○ /fees
+├ ○ /fraud
+├ ○ /fx
+├ ○ /hr
+├ ○ /incidents
+├ ○ /insurance
+├ ○ /investments
+├ ○ /kyc
+├ ○ /loans
+├ ○ /logistics
+├ ○ /merchants
+├ ○ /notifications
+├ ○ /payments
+├ ○ /payroll
+├ ○ /profile
+├ ○ /rbac
+├ ○ /rbac/groups
+├ ○ /rbac/permissions
+├ ○ /rbac/resources
+├ ○ /rbac/roles
+├ ○ /reports
+├ ○ /rewards
+├ ○ /savings
+├ ○ /security
+├ ○ /settlements
+├ ○ /staff
+├ ○ /support
+├ ○ /system
+├ ○ /transactions
+├ ○ /treasury
+└ ○ /webhooks
+
+
+○  (Static)  prerendered as static content
+

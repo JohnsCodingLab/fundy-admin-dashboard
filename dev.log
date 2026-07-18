@@ -1,0 +1,71 @@
+
+> fundy-admin-dashboard@0.1.0 dev
+> next dev
+
+▲ Next.js 16.1.6 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://10.108.202.201:3000
+
+✓ Starting...
+✓ Ready in 1414ms
+○ Compiling /disputes ...
+ GET /disputes 200 in 5.5s (compile: 5.2s, render: 345ms)
+ GET /fees 200 in 682ms (compile: 648ms, render: 34ms)
+ GET /notifications 200 in 991ms (compile: 955ms, render: 36ms)
+ GET /chats 200 in 1176ms (compile: 1126ms, render: 50ms)
+✓ Compiled in 425ms
+ GET /chats 200 in 34ms (compile: 6ms, render: 28ms)
+ GET /hr 200 in 360ms (compile: 334ms, render: 26ms)
+ GET /payroll 200 in 380ms (compile: 356ms, render: 24ms)
+ GET /community 200 in 485ms (compile: 463ms, render: 22ms)
+ GET /api 200 in 2.1s (compile: 2.0s, render: 94ms)
+ GET /api 200 in 72ms (compile: 18ms, render: 55ms)
+✓ Compiled in 122ms
+✓ Compiled in 125ms
+ GET /webhooks 200 in 418ms (compile: 368ms, render: 50ms)
+ GET /config 200 in 335ms (compile: 314ms, render: 21ms)
+ GET /profile 200 in 371ms (compile: 342ms, render: 30ms)
+ GET /logistics 200 in 378ms (compile: 351ms, render: 27ms)
+ GET / 200 in 552ms (compile: 482ms, render: 71ms)
+ GET /analytics 200 in 1348ms (compile: 1265ms, render: 83ms)
+ GET /analytics 200 in 58ms (compile: 5ms, render: 54ms)
+ GET /analytics 200 in 42ms (compile: 3ms, render: 39ms)
+ GET /reports 200 in 438ms (compile: 408ms, render: 30ms)
+✓ Compiled in 537ms
+ GET /security 200 in 457ms (compile: 421ms, render: 36ms)
+ GET /rbac/resources 200 in 380ms (compile: 340ms, render: 40ms)
+ GET /rbac/permissions 200 in 350ms (compile: 327ms, render: 23ms)
+✓ Compiled in 61ms
+✓ Compiled in 50ms
+ GET /rbac/roles 200 in 423ms (compile: 378ms, render: 45ms)
+ GET /rbac/roles 200 in 40ms (compile: 11ms, render: 29ms)
+✓ Compiled in 153ms
+✓ Compiled in 110ms
+ GET /rbac/roles 200 in 39ms (compile: 11ms, render: 28ms)
+ GET /rbac/permissions 200 in 123ms (compile: 81ms, render: 41ms)
+ GET /rbac/permissions 200 in 35ms (compile: 5ms, render: 30ms)
+ GET /rbac/resources 200 in 102ms (compile: 71ms, render: 32ms)
+ GET /rbac/resources 200 in 70ms (compile: 4ms, render: 66ms)
+✓ Compiled in 1720ms
+ GET /rbac/groups 200 in 478ms (compile: 432ms, render: 45ms)
+ GET /rbac/groups 200 in 75ms (compile: 5ms, render: 69ms)
+✓ Compiled in 522ms
+ GET /rbac/groups 200 in 263ms (compile: 202ms, render: 61ms)
+ GET /rbac/resources 200 in 37ms (compile: 9ms, render: 28ms)
+ GET /rbac/resources 200 in 28ms (compile: 3ms, render: 25ms)
+ GET /rbac/permissions 200 in 124ms (compile: 96ms, render: 28ms)
+ GET /rbac/roles 200 in 122ms (compile: 83ms, render: 39ms)
+✓ Compiled in 236ms
+ GET /rbac/roles 200 in 88ms (compile: 9ms, render: 79ms)
+✓ Compiled in 113ms
+✓ Compiled in 213ms
+✓ Compiled in 109ms
+ GET /rbac/resources 200 in 154ms (compile: 118ms, render: 36ms)
+ GET /rbac/permissions 200 in 38ms (compile: 12ms, render: 27ms)
+ GET /rbac/groups 200 in 36ms (compile: 13ms, render: 23ms)
+ GET /rbac/roles 200 in 29ms (compile: 11ms, render: 18ms)
+✓ Compiled in 350ms
+✓ Compiled in 153ms
+ GET /rbac/roles 200 in 45ms (compile: 13ms, render: 32ms)
+✓ Compiled in 112ms
+✓ Compiled in 100ms
